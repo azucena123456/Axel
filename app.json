@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Axel",
+    "slug": "Axel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.axel",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Axel necesita acceso a tu micrófono para que puedas registrar tareas con tu voz.",
+        "NSPhotoLibraryUsageDescription": "Axel necesita acceso a tu galería para adjuntar imágenes a tus tareas.",
+        "NSCameraUsageDescription": "Axel necesita acceso a tu cámara para tomar fotos y adjuntarlas a tus tareas.",
+        "NSFaceIDUsageDescription": "Axel necesita acceso a Face ID para una autenticación rápida y segura."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.yourcompany.axel",
+      "permissions": [
+        "RECORD_AUDIO",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "USE_BIOMETRIC"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "mode": "development"
+        }
+      ]
+    ]
+  }
+}
